@@ -25,7 +25,8 @@ release notes.
   change are rewritten.
 - **Tables you can edit in place** — type in cells, and copy or paste cells
   to and from a spreadsheet with their bold, italic and strikethrough.
-  Pasting text and tables copied together keeps both, in order. `Tab`
+  Pasting text and tables copied together keeps both, in order, and lists
+  inside a pasted table's cells stay as marked lines. `Tab`
   chooses the next cell's text, `Enter` breaks the line in a cell, and
   `Alt+↑` or `Alt+↓` adds a row.
 - **Your files stay as they are** — opening and saving never rewrites line
@@ -49,8 +50,9 @@ release notes.
   **Open with Etonym**.
 - **Copy and paste anywhere** — copying keeps formatting when you paste into
   a word processor or mail. Formatted text pasted from a web page or a
-  document becomes Markdown; `Ctrl+Shift+V` pastes plain text. Print a note
-  with `Ctrl+P`.
+  document becomes Markdown; `Ctrl+Shift+V` pastes plain text. Right-click
+  in a note or a text field for Cut, Copy and Paste. Print a note with
+  `Ctrl+P`.
 - **Search** across all notes and step through the results with Previous and
   Next (`F4`); the search words are marked in the open note. **Find in note**
   (`Ctrl+F`) shows which match you are on and how many there are. Quick open
