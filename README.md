@@ -37,10 +37,14 @@ release notes.
 - **Standard Markdown** — new links and images are relative links that GitHub
   and GitLab display the same way. Links that point to nothing are marked in
   the note, and **Find broken links** lists them all.
-- **Mermaid diagrams** drawn inside the app, offline.
+- **Mermaid diagrams** drawn inside the app, offline. HTML files in your
+  folder open read-only with scripts off, and **Open in browser** shows them
+  in full.
 - **Git in one tab** — review changes, commit and push, fetch and pull,
   switch and merge branches, and resolve conflicts without a terminal. Each
-  note has its own history. Diffs mark the changed words, fold unchanged
+  note has its own history, and the repository history lists the commits,
+  with their branches and tags, above the picked commit's files and changes.
+  Diffs mark the changed words, fold unchanged
   lines and show old and new line numbers. Set the name and email your
   commits use for one folder, or keep your global git settings. It uses the
   git installed on your computer.
