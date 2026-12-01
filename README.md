@@ -37,9 +37,9 @@ release notes.
 - **Standard Markdown** — new links and images are relative links that GitHub
   and GitLab display the same way. Links that point to nothing are marked in
   the note, and **Find broken links** lists them all.
-- **Mermaid diagrams** drawn inside the app, offline. HTML files in your
-  folder open read-only with scripts off, and **Open in browser** shows them
-  in full.
+- **Mermaid diagrams** drawn inside the app, offline. With **Show HTML files**
+  on in Settings, HTML files open read-only with scripts off, and
+  **Open in browser** shows them in full.
 - **Git in one tab** — review changes, commit and push, fetch and pull,
   switch and merge branches, and resolve conflicts without a terminal. Each
   note has its own history, and the repository history lists the commits,
