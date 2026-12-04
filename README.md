@@ -15,8 +15,10 @@ release notes.
 
 - **Live preview editing** — headings, lists, tables, links and images render
   as you type; the line you are editing shows its Markdown source. A
-  formatting toolbar is always in view. Body text uses the bundled Pretendard
-  font, so Korean and Latin text look the same on every computer.
+  formatting toolbar is always in view. Switch between **Editing** and
+  **Reading**, and between **Normal**, **Wide** and **Full** text width, from
+  the path line. Body text uses the bundled Pretendard font, so Korean and
+  Latin text look the same on every computer.
 - **An outline beside the note** — the note's headings stay in a panel next
   to the editor, with the section you are in marked; click one to bring that
   heading a quarter down the screen. Show or hide it with `Ctrl+Shift+\`.
@@ -36,8 +38,10 @@ release notes.
   read or written.
 - **Standard Markdown** — new links and images are relative links that GitHub
   and GitLab display the same way. Links that point to nothing are marked in
-  the note, and **Find broken links** lists them all.
-- **Mermaid diagrams** drawn inside the app, offline. With **Show HTML files**
+  the note, and **Find broken links** lists them all. Plain web addresses
+  show as links, and `Ctrl`+click opens them.
+- **Mermaid diagrams** drawn inside the app, offline, with outlined shapes
+  and their own colors for decisions, databases and notes. With **Show HTML files**
   on in Settings, HTML files open read-only with scripts off, and
   **Open in browser** shows them in full.
 - **Git in one tab** — review changes, commit and push, fetch and pull,
@@ -54,7 +58,8 @@ release notes.
   **Open with Etonym**.
 - **Copy and paste anywhere** — copying keeps formatting when you paste into
   a word processor or mail. Formatted text pasted from a web page or a
-  document becomes Markdown; `Ctrl+Shift+V` pastes plain text. Right-click
+  document becomes Markdown; `Ctrl+Shift+V` pastes plain text. Paste a web
+  address over selected text to make it a link. Right-click
   in a note or a text field for Cut, Copy and Paste. Print a note with
   `Ctrl+P`.
 - **Search** across all notes and step through the results with Previous and
