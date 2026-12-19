@@ -36,6 +36,12 @@ release notes.
   keeps its own data outside your folder. A folder you already keep with
   another Markdown app opens as is, and that app's settings folder is never
   read or written.
+- **Changes from other programs in view** — when another program, such as an
+  AI coding assistant, rewrites the note you have open, the lines it changed
+  are marked in the margin (`Alt+F5` steps through them), and the text it
+  replaced is kept on this computer for 30 days, ready to restore. Notes
+  changed outside Etonym that you have not opened yet get a dot in the file
+  tree.
 - **Standard Markdown** — new links and images are relative links that GitHub
   and GitLab display the same way. Links that point to nothing are marked in
   the note, and **Find broken links** lists them all. Plain web addresses
@@ -49,7 +55,10 @@ release notes.
   note has its own history, and the repository history lists the commits,
   with their branches and tags, above the picked commit's files and changes.
   Diffs mark the changed words, fold unchanged
-  lines and show old and new line numbers. Set the name and email your
+  lines and show old and new line numbers. Click a changed line's number to
+  open the note at that line, step to the next changed file from the path
+  line, and use **Copy location** to hand a note's path and lines to an AI
+  tool. Set the name and email your
   commits use for one folder, or keep your global git settings. It uses the
   git installed on your computer.
 - **A terminal and Explorer at hand** — open the OS terminal in your folder

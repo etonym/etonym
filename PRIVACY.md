@@ -1,6 +1,6 @@
 # Etonym Privacy Policy
 
-Last updated: November 14, 2026
+Last updated: December 13, 2026
 
 Etonym is a note-taking application that runs on your device. This policy describes what the application (the "Software") does with information. In short: it collects nothing, and your notes never leave your device unless you send them somewhere yourself.
 
@@ -14,7 +14,7 @@ Your notes and attachments stay in the folders you open. The Software does not a
 
 The Software keeps its own data on your device only:
 
-- (a) for each folder you open, a search cache, which holds a copy of the text of its notes, and the last open note with its cursor position, in the application data folder of your operating system. When a folder leaves the list of folders, this data is deleted;
+- (a) for each folder you open, a search cache, which holds a copy of the text of its notes, the last open note with its cursor position, and the text an open note held just before another program replaced it, so that you can get it back, in the application data folder of your operating system. Replaced text is offered for 30 days and deleted the next time you open a folder after that. When a folder leaves the list of folders, all of this data is deleted;
 - (b) the list of folders you opened, your settings, the window size and position, and copies of this policy, the license agreement and the open-source notices once you open them from Settings, in the same folder; and
 - (c) an error log in the application log folder of your operating system. The log holds error codes, file and folder paths and program messages, including the error output of Git and of any Git hooks you set up. The Software does not write the text of your notes to it, but a hook that prints note text puts that text in the log. The log is never sent anywhere. You can open its folder from Settings > About > Log folder, and read it before you share it with anyone.
 
