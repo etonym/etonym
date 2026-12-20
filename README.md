@@ -75,6 +75,9 @@ release notes.
   Next (`F4`); the search words are marked in the open note. **Find in note**
   (`Ctrl+F`) shows which match you are on and how many there are. Quick open
   by file name.
+- **English or Korean** — Etonym starts in your system's language. Pick
+  **English** or **한국어** under **Language** in Settings > Appearance; it
+  applies the next time you start Etonym.
 - **Works offline** — the network is used only to check for updates and to
   reach the git remotes you set up.
 
